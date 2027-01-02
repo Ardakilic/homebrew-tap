@@ -5,21 +5,21 @@ class RbScrobbler < Formula
 
   on_macos do
     if Hardware::CPU.arm?
-      url "https://github.com/jeselnik/rb-scrobbler/releases/download/v2.4/rb-scrobbler-darwin-arm64"
-      sha256 "a2965c9988f85a5d15b9f236f1d9d9a57877c989a6855740b6e4fad128ea84da"
+      url "https://github.com/jeselnik/rb-scrobbler/releases/download/v2.4.1/rb-scrobbler-darwin-arm64"
+      sha256 "a0f25b4b0b199b4a7645d1c03be44a1c4ce73217468295243cad56dd6c0c5251"
     else
-      url "https://github.com/jeselnik/rb-scrobbler/releases/download/v2.4/rb-scrobbler-darwin-amd64"
-      sha256 "24fe2b5b6a1fe2a127476d9153be91cb8d54d03fc8334bead2ab95c93a2585d9"
+      url "https://github.com/jeselnik/rb-scrobbler/releases/download/v2.4.1/rb-scrobbler-darwin-amd64"
+      sha256 "60294862855c7925e9b835d28c6545b95706fd155df6eaa55a176b86cdf91e9e"
     end
   end
 
   on_linux do
     if Hardware::CPU.arm?
-      url "https://github.com/jeselnik/rb-scrobbler/releases/download/v2.4/rb-scrobbler-linux-arm64"
-      sha256 "9025ad0bf6d748c9cbf4acc1f9562795d65d76f749433ae903cc14350e3e92f0"
+      url "https://github.com/jeselnik/rb-scrobbler/releases/download/v2.4.1/rb-scrobbler-linux-arm64"
+      sha256 "14239efbbf1edc39ee2db92b7f8aaec403cc00be45b717d581ae60c8163550ce"
     else
-      url "https://github.com/jeselnik/rb-scrobbler/releases/download/v2.4/rb-scrobbler-linux-amd64"
-      sha256 "f3b6103e2bbd5e93d69a20aff7767f7dbbd807476b499405ca583cdf39ff7d3b"
+      url "https://github.com/jeselnik/rb-scrobbler/releases/download/v2.4.1/rb-scrobbler-linux-amd64"
+      sha256 "0d9f018f925cada00a6022ca5dfe9c372ba3394745d4ec0db7cb8cd98288d009"
     end
   end
 
